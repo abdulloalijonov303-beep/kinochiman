@@ -197,7 +197,7 @@ bot.on("text", async (ctx) => {
         return ctx.replyWithVideo(
             movies[text],
             {
-                caption: "🎬 Kino topildi 🍿"
+                caption: "🎬 Kino topildi 🍿 Sizga Maroqli Tomosha tilaymiz."
             }
         )
     }
